@@ -1,0 +1,19 @@
+MY COLLECTIONS - UPDATE PACKAGE
+
+Base project preserved from the supplied v1.3.0 ZIP.
+
+Included:
+- OCR controls in the photo viewer for Arabic, English and French using Tesseract.js.
+- Extracted text is saved with the photo in IndexedDB.
+- Extracted text can be edited and saved.
+- Device/browser text-to-speech button.
+- Clear back arrow in the photo viewer.
+- Android APK workflow available under the required .yml filename.
+- Existing Pages workflow, appId, and IndexedDB database retained.
+
+Limitations:
+- OCR loads Tesseract.js and language data from the internet. The first OCR run may download large language files; fully offline OCR is not guaranteed.
+- PIN/app-lock and native fingerprint/face authentication are NOT included in this ZIP yet. They require a separate tested implementation; no fake biometric screen was added.
+- This is source code, not a prebuilt APK. Use GitHub Actions > Build Android APK > Run workflow, then download the my-collections-debug-apk artifact.
+
+Keep the original ZIP as your backup. Upload the updated project contents to the same repository, preserving the same appId and database.
